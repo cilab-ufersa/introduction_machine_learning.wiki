@@ -6,6 +6,7 @@ Caso você esteja usando um sistema operacional **Linux** ou **Mac Osx** o pytho
 # 2. Configurando um ambiente virtual 
 
 Primeiramente vamos instalar o venv,  para isso executaremos o seguinte comando:
+
 **Unix/Mac Os**
 ```python
   python3 -m pip install virtualenv
