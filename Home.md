@@ -1,1 +1,3 @@
-Welcome to the introduction_machine_learning wiki!
+
+1. [Primeiros passos com Python](https://github.com/cilab-ufersa/introduction_machine_learning/wiki/Primeiros-passos-com-Python)
+2. [Ambientes de desenvolvimento integrado](https://github.com/cilab-ufersa/introduction_machine_learning/wiki/Ambientes-de-desenvolvimento-integrado)
