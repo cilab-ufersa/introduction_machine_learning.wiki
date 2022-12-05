@@ -47,3 +47,9 @@ uma vez criado o ambiente virtual, irémos executar:
 ```python
    deactivate
 ```
+
+## Links úteis 📚
+
+- [Python](https://www.python.org/)
+- [Jupyter Notebook](https://jupyter.org/): ambiente de desenvolvimento para Python
+- [Google Colab](https://colab.research.google.com/): ambiente de desenvolvimento gratuito e em nuvem para Python. Permite a execução de código em Python, R, SQL e Markdown.
