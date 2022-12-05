@@ -17,3 +17,33 @@ Primeiramente vamos instalar o venv,  para isso executaremos o seguinte comando:
   py -m install virtualenv
 
 ```
+
+# 3. Criando o ambiente virtual
+
+para criarmos o ambiente virtual deveremos executar o seguinte comando:
+```python
+   python3 -m venv cilab
+
+```
+dessa forma irá criar um ambiente virtual chamado "cilab", podemos trocar esse nome para qualquer outro.
+
+# 4. Ativando o ambiente virtual
+
+uma vez criado o ambiente virtual, irémos executar:
+
+**Windows**
+```python
+   cilab\Scripts\activate.bat
+
+```
+
+**Unix/Mac Os**
+```python
+   source cilab/bin/activate
+
+```
+# 5. Desativando o ambiente virtual
+
+```python
+   deactivate
+```
