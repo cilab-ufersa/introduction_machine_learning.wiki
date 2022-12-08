@@ -14,7 +14,7 @@ Primeiramente vamos instalar o venv,  para isso executaremos o seguinte comando:
 ```
 **Windows**
 ```python
-  py -m install virtualenv
+  py -m pip install virtualenv
 
 ```
 
