@@ -21,6 +21,7 @@ Primeiramente vamos instalar o venv,  para isso executaremos o seguinte comando:
 # 3. Criando o ambiente virtual
 
 para criarmos o ambiente virtual deveremos executar o seguinte comando:
+
 **Unix/Mac Os**
 ```python
    python3 -m venv cilab
