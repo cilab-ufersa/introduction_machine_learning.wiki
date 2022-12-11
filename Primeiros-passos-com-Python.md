@@ -21,9 +21,14 @@ Primeiramente vamos instalar o venv,  para isso executaremos o seguinte comando:
 # 3. Criando o ambiente virtual
 
 para criarmos o ambiente virtual deveremos executar o seguinte comando:
+**Unix/Mac Os**
 ```python
    python3 -m venv cilab
 
+```
+**Windows**
+```python
+   py -m venv cilab
 ```
 dessa forma irá criar um ambiente virtual chamado "cilab", podemos trocar esse nome para qualquer outro.
 
@@ -42,7 +47,14 @@ uma vez criado o ambiente virtual, irémos executar:
    source cilab/bin/activate
 
 ```
-# 5. Desativando o ambiente virtual
+# 5. Instalando módulos python
+
+```python
+   python -m pip install pandas
+```
+este é um exemplo de como se instala módulos no python, nesse exemplo será instalado o pandas no seu ambiente virtual.
+
+# 6. Desativando o ambiente virtual
 
 ```python
    deactivate
