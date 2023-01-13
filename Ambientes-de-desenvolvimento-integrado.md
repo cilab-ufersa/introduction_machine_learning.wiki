@@ -1,2 +1,5 @@
-#  Integrated Development Environment (IDE)
+#  1. O que é uma IDE?
+Uma IDE, também conhecida como ambiente de desenvolvimento integrado, é um programa que reune ferramentas para auxiliar o desenvolvedor a escrever de forma mais fácil o código e o auxiliando nesse processo.
 
+# 2. IDEs
+Existem várias IDEs disponiveis, a maioria grátuitas, mas vamos focar nas IDEs para python, temos como exemplo o vscode da microsoft que pode ser usado para a maior parte das linguagens de programação, desde que você tenha o interpretador/compilador dessa linguagem, temos o pycharm da jetbrains, que é uma IDE especifica para a linguagem python, temos o jupyter notebook, que é dividido em células e dessa forma é mais fácil de explicar algum trecho de código, pois você pode rodar apenas aquela célula especifica e ver o que acontece, temos o spyder que é mais voltado para a área cientifica.
